@@ -20,6 +20,4 @@ sugere-se aos produtores que medidas de controle sejam adotadas. Entre estas med
 
 ## Resultados:
 
-## Conclusão: 
-
-## Referências:
+## Conclusão:
