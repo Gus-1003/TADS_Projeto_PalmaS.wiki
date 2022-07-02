@@ -19,5 +19,7 @@ sugere-se aos produtores que medidas de controle sejam adotadas. Entre estas med
 * Segue-se o treinamento de modelos de classificação, com o estudo de viabilidade de técnicas clássicas, como haar cascade, e técnicas atuais de aprendizagem de máquina
 
 ## Resultados:
+> Veja na pasta "Primeiros testes" -> A partir do teste 3
 
 ## Conclusão:
+* A extração de características a partir dos contornos limita a aplicação se tratando de um problema que possui muitos aglomerados de objetos. Como visto na Figura 3b onde um aglomerado de cochonilhas de instar 1 é interpretado pelo algoritmo como um ser adulto de instar 3. A forma utilizada nesse projeto para diminuir a influência dos aglomerados foi utilizar as cores dos objetos como um atributo que destacasse as diferenças entre os instares contudo o problema não foi completamente sanado, isso abre margem para futuros trabalhos.
